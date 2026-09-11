@@ -79,8 +79,6 @@ B1-1/
 
 ## 스크린샷
 
-> 배포 후 데스크톱 / 모바일 / 다크모드 스크린샷을 이 섹션에 추가합니다.
-
-- 데스크톱: `(이미지 추가 예정)`
-- 모바일: `(이미지 추가 예정)`
-- 다크 모드: `(이미지 추가 예정)`
+| 데스크톱 (라이트) | 데스크톱 (다크) | 모바일 |
+| --- | --- | --- |
+| ![데스크톱 라이트 모드 화면](images/screenshots/desktop-light.jpg) | ![데스크톱 다크 모드 화면](images/screenshots/desktop-dark.jpg) | ![모바일 반응형 화면, 햄버거 메뉴와 Skills 그리드](images/screenshots/mobile.png) |
