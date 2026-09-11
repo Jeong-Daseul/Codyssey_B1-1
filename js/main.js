@@ -180,8 +180,8 @@ const projectsState = {
   activeFilter: 'all',
 };
 
-const escapeHtml = (str = '') =>
-  str.replace(/[&<>"']/g, (char) => ({
+const escapeHtml = (str) =>
+  String(str ?? '').replace(/[&<>"']/g, (char) => ({
     '&': '&amp;',
     '<': '&lt;',
     '>': '&gt;',
