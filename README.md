@@ -5,8 +5,8 @@
 
 ## 배포 URL
 
-- GitHub Pages: `(배포 후 URL 입력 예정)`
-- GitHub 저장소: `https://github.com/Jeong-Daseul/(저장소명 입력 예정)`
+- GitHub Pages: https://jeong-daseul.github.io/b1-1-portfolio/
+- GitHub 저장소: https://github.com/Jeong-Daseul/b1-1-portfolio
 
 ## 사용 기술
 
